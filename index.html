@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#111b58" />
+  <meta name="description" content="Computer Science Foundation fanlari uchun test platformasi." />
+  <title>Computer Science Foundation — Test Platformasi</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" id="brandHome" aria-label="Bosh sahifa">
+        <span class="brand-mark">CS</span>
+        <span><strong>Computer Science</strong><small>Foundation · Test platformasi</small></span>
+      </a>
+      <nav class="top-actions">
+        <span id="connectionBadge" class="connection-badge">Demo rejim</span>
+        <button class="btn btn-ghost btn-small" id="teacherNav">Ustoz kabineti</button>
+      </nav>
+    </header>
+    <main id="app" class="main-content" aria-live="polite"></main>
+    <footer class="footer">
+      <span>Computer Science Foundation</span>
+      <span>Bilim · Amaliyot · Natija</span>
+    </footer>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
